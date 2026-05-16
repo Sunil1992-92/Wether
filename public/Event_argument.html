@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Event_Argument</title>
+    <script>
+        function Player(obj,e){
+            document.write(`
+            Button Name:=> ${obj.name}<br>
+            X Position:=> ${e.clientX}<br>
+            Y Position:=> ${e.clientY}<br>
+            CtrlKey:=> ${e.ctrlKey}<br> `)
+        }
+    </script>
+</head>
+<body>
+
+    <button name="play" onclick="Player(this,event)">Play</button>
+    <button name="pause" onclick="Player(this,event)">Pause</button>
+    <button name="stop" onclick="Player(this,event)">Stop</button>
+
+</body>
+</html>

@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=3.0">
+    <title>Event_Listener</title>
+    <script>
+        function bodyLoad(){
+            document.getElementById("btnDelete").addEventListener("click",(event)=>{
+                document.write(`
+                Button Id:=>${event.target.id}<br>
+                Button Name:=>${event.target.name}<br>
+                Button X Position:=> ${event.clientX}<br>
+                Button Y Position:=> ${event.clientY}<br>
+                Button Value:=> ${event.target.value}
+                `)
+            })
+        }
+
+    </script>
+</head>
+<body onload="bodyLoad()">
+    <button id="btnDelete" name="Delete" value="55">Delete</button>
+</body>
+</html>

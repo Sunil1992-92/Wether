@@ -1,0 +1,17 @@
+{
+    "title":"Apple iPhone 17(Mist Blue, 256Gb)",
+    "rating":{
+        "rate":2.6,
+        "rating":6348,
+        "review":327
+    },
+    "price":82550,
+    "features":[
+        "256 GB ROM",
+        "A19 Chip 6 Core Processor| Hexa Core",
+        "48 + 48MP Rear Camera",
+        "18MP Front Camera",
+        "6.3 Inches All Screen OLED Display"
+    ],
+        "image": "/iphoneb.PNG"
+}

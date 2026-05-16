@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Event_Propagation</title>
+    <script>
+        function navClick(){
+         alert("Nav Clicked");
+        }
+
+        function seacrhClick(e){
+            e.stopPropagation();
+            alert("Search Clicked");
+             
+        }
+    </script>
+
+</head>
+<body>
+    <nav style="border: 2px solid black; padding: 20px;" onclick="navClick()">
+        <h3>Amezon</h3>
+        <button onclick="seacrhClick(event)">Search</button>
+    </nav>
+</body>
+</html>

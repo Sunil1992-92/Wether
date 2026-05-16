@@ -1,0 +1,12 @@
+<script>
+     var id=Symbol()
+    var product={
+        [id]:5,
+        Name:"Samsung",
+        Price:15000
+    }
+    for(var property in product){
+        document.write(property+"<br>")
+    }
+    document.write("Id="+product[id]);
+</script>

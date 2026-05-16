@@ -1,0 +1,43 @@
+{
+    "categories":[
+    {
+        "CategoryId":1,
+        "Name":"Electronics"
+    },
+    {
+        "CategoryId":2,
+        "Name":"Faishon"
+    }
+],
+
+    "products":[
+        {
+            "id":1,
+            "Title":"Samsung TV",
+            "Price":3400.33,
+            "Rating":3.4,
+            "CategoryId":1
+        },
+        {
+            "id":2,
+            "Title":"Mobile",
+            "Price":14000.33,
+            "Rating":4.4,
+            "CategoryId":1
+        },
+        {
+            "id":3,
+            "Title":"Kids Jeans",
+            "Price":400.33,
+            "Rating":3.8,
+            "CategoryId":2
+        },
+        {   
+            "id":4,
+            "Title":"Shirt",
+            "Price":4000.33,
+            "Rating":4.2,
+            "CategoryId":2
+        }
+    ]
+}

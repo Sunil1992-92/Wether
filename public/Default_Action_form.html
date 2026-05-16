@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stop_Default_Action</title>
+    <script>
+        function Submit(e){
+            e.preventDefault();
+            alert('Form Submitted to Server')
+        }
+    </script>
+
+</head>
+<body>
+    <form onsubmit="Submit(event)">
+        User Name: <input type="text" name="username">
+        <button>Submit</button>
+    </form>
+</body>
+</html>

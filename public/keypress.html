@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        function varifyUser(){
+           var user=document.getElementById("txtUser").value;
+           if(user==='admin'){
+            document.getElementById('msg').innerHTML='Success';
+           } else{
+             document.getElementById('msg').innerHTML='Unsuccess';
+           }
+        }
+    </script>
+</head>
+<body>
+    <h1>KeyPress Example</h1>
+    <dl>
+        <dt>User Name</dt>
+        <dd><input type="text" onkeypress="varifyUser()" id="txtUser"></dd>
+        <dd id="msg"></dd>
+    </dl>
+</body>
+</html>

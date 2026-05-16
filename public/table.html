@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../node_modules/bootstrap-icons/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="../node_modules/bootstrap/dist/css/bootstrap.css">
+    <script src="../node_modules/bootstrap/dist/js/bootstrap.bundle.js"></script>
+    <title>Product_Deatil</title>
+    <script>
+        var products=[
+            
+            {Name:"Samsung",Price:25200,Photo:"./image/banner.jpg"},
+            {Name:"TV",Price:25200,Photo:"./image/google.png"},
+            {Name:"Samsung",Price:25200,Photo:"./image/icc.jpeg"},
+            {Name:"TV",Price:25200,Photo:"./image/picon.png"},
+            {Name:"Samsung",Price:25200},
+            {Name:"TV",Price:25200},
+            {Name:"Samsung",Price:25200},
+            {Name:"TV",Price:25200},
+                ];
+
+    function loadProduct(){
+        for(var data of products){
+            var tr=document.createElement('tr');
+            
+            var tdName=document.createElement('td');
+            var tdPrice=document.createElement('td');
+            var tdPhote=document.createElement('td');
+            
+            tdName.innerHTML=data.Name;
+            tdPrice.innerHTML=data.Price;
+            tdPhote.innerHTML=`
+            <img src=${data.Photo} width="100" height="100">`;
+
+            tr.appendChild(tdName);
+            tr.appendChild(tdPrice);
+            tr.appendChild(tdPhote);
+
+            document.querySelector("tbody").appendChild(tr);
+
+
+        }
+    }
+
+    </script>
+</head>
+<body class="container-fluid ">
+    <div class="d-flex justify-content-center mt-3">
+        <h1>Product Deatails</h1>
+<button onclick="loadProduct()" class="btn btn-primary ms-2">Load Product</button>
+
+    </div>
+    <div class="container-fluid  d-flex justify-content-center mt-5">
+        <table class="table table-hover w-50">
+            <thead>
+                <th>Name</th>
+                <th>Price</th>
+                <th>Photo</th>
+            </thead>
+            <tbody>
+
+            </tbody>
+
+
+    </table>
+    </div>
+    
+</body>
+</html>    
